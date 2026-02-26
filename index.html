@@ -1,0 +1,66 @@
+<!doctype html>
+<html data-theme="white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>payoo</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- css -->
+     <link rel="stylesheet" href="tailwind.config.css">
+    <!-- tailwind + daisyUi -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <section class="logo w-[420px] bg-[#F4F5F7] mx-auto pb-20">
+      <div class="w-[200px] mx-auto pt-40 pb-10">
+        <img src="images/Logo-full.png" alt="" />
+      </div>
+      <div>
+        <fieldset
+          class="fieldset bg-white border-base-300 rounded-3xl w-[85%] border p-4 mx-auto space-y-2 "
+        >
+          <label class="label">Mobile Number</label>
+          <input
+            type="tel"
+            maxlength="11"
+            id="input-mobaile"
+            class="input bg-base-200 rounded-full p-2.5"
+            placeholder="Enter your number"
+            value="01757234194"
+          />
+
+          <label class="label mt-">4 Digit Pin</label>
+          <input
+            type="password"
+            maxlength="4"
+            id="input-pin"
+            class="bg-base-200 rounded-full p-2.5"
+            placeholder="Enter 4 Digit Pin"
+          />
+
+          <button id="btn-login"  class="btn btn-neutral rounded-full">
+            Login
+          </button>
+        </fieldset>
+      </div>
+    </section>
+
+    <script src="payoo.js"></script>
+    <!-- <script src="meshin.js"></script> -->
+    <!-- <script src="cashOut.js"></script> -->
+    
+  </body>
+</html>
